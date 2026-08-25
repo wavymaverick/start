@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "cloudflare-skills": {
+      "source": {
+        "source": "github",
+        "repo": "cloudflare/skills"
+      }
+    }
+  }
+}
